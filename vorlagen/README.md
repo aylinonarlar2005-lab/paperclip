@@ -17,5 +17,11 @@ So benutzt du diese Dateien: Inhalt kopieren und in Paperclip an der passenden S
 4. Budget pro Agent mit **harter Grenze** setzen.
 5. Freigaben auf **„Ask first“** für: veröffentlichen, E-Mails senden, kaufen, neue Agenten einstellen, Geld ausgeben.
 
+## Miruki
+Die Dateien für Miruki liegen im Ordner `miruki/`. Dazu gehört `kontext_brand_bibel.md` aus diesem Ordner.
+- Zuerst einstellen: Content-Lead (`01`) und Marken-Prüfer (`02`).
+- Später vielleicht ein dritter Agent für den Shop, wenn regelmäßig Bestellungen kommen.
+- Codex über das ChatGPT-Abo zählt in Paperclip als 0 $. Das Budget bremst diese Agenten also nicht, deshalb immer nur eine Aufgabe gleichzeitig geben.
+
 ## Platzhalter
 Alles in `[ECKIGEN KLAMMERN]` musst du selbst ausfüllen, bevor du es einfügst.
