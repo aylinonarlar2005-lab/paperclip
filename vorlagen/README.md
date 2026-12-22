@@ -20,7 +20,7 @@ So benutzt du diese Dateien: Inhalt kopieren und in Paperclip an der passenden S
 ## Miruki
 Die Dateien für Miruki liegen im Ordner `miruki/`. Dazu gehört `kontext_brand_bibel.md` aus diesem Ordner.
 - Zuerst einstellen: Content-Lead (`01`) und Marken-Prüfer (`02`).
-- Später vielleicht ein dritter Agent für den Shop, wenn regelmäßig Bestellungen kommen.
+- Zuerst geht es nur um Follower auf TikTok und Instagram. Ein dritter Agent für Webseite und Shop kommt erst, wenn du wirklich verkaufst.
 - Codex über das ChatGPT-Abo zählt in Paperclip als 0 $. Das Budget bremst diese Agenten also nicht, deshalb immer nur eine Aufgabe gleichzeitig geben.
 
 ## Platzhalter
