@@ -23,11 +23,36 @@ Die Brand-Bibel ist älter. Diese Punkte gehen vor:
 | Inhalt | Kurze Videos mit Mika und Kiko | Glitzernde Y2K-Bilder mit Spruch |
 | Richtwert | Etwa 1 pro Tag | Etwa 1 pro Tag |
 | Text im Bild | Keiner | Ein kurzer Spruch |
-| Kontoname | [FRAGE] | [FRAGE] |
+| Kontoname | @miruki.tv | [FRAGE] |
+
+## Figurenstil
+Aus den bisherigen Beiträgen abgelesen:
+- Gezeichneter 2000er-Cartoon mit klaren Linien und flachen Farben, wie ein Modespiel von 2005. Keine echten Menschen.
+- Ein Beitrag (Mika auf dem Bett) sieht aus wie ein altes 3D-Spiel. Das ist die Ausnahme, bis ich etwas anderes sage.
+- **Mika** ist überall gut wiederzuerkennen.
+- **Kiko** wechselt: mal gerader Pony, mal Seitenscheitel. Das Top ist mal mint, mal türkis, mit und ohne „Celebrity“. Die Hose ist mal beige, mal schwarz. Tattoos an den Armen sind mehrmals zu sehen, stehen aber nicht in der Brand-Bibel.
+
+## Bisherige TikTok-Beiträge
+Stand 22.12.2026: 10 Beiträge, 5 Follower, 82 Likes, noch kein Profiltext. Neueste zuerst, beschrieben nach dem Titelbild:
+
+| Titelbild | Aufrufe |
+|---|---|
+| Mika vor einem rosa Laden mit Taschen | 263 |
+| Rosa Bildrauschen | 70 |
+| Mika mit Digitalkamera auf dem Bett, 3D-Spiel-Look | 118 |
+| Kiko winkt, mit Earbuds und „Diva!“-Case | 78 |
+| Mika mit Kabelsalat | 75 |
+| Mika und Kiko, Text „Every 2005 girl had…“ | 72 |
+| Mika mit Earbuds und Case | 76 |
+| Mika und Kiko sehen sich ein Foto an | 217 |
+| „Diva!“-Rahmen mit Foto der beiden, „Summer 2005“ | 216 |
+| Pinkes Klapphandy mit SMS „Welcome to MIRUKI“ | 253 |
+
+Die Zahlen sind noch zu klein für sichere Schlüsse. Als Vermutung zum Testen: Vier Beiträge liegen über 200, darunter Laden, Foto und Klapphandy, also kleine Szenen mit einem Gegenstand.
 
 ## Noch offen
-- [FRAGE: Welche Episoden der Tokyo Diaries gibt es schon? Bitte Nummer und Inhalt in einem Satz.]
-- [FRAGE: Sehen Mika und Kiko gezeichnet aus, wie 3D-Figuren oder wie echte Menschen?]
+- [FRAGE: Welche der Beiträge oben zählen als Folgen der Tokyo Diaries, und mit welcher Nummer?]
+- [FRAGE: Wie soll Kiko fest aussehen? Siehe „Figurenstil“.]
 - [FRAGE: Soll die Endkarte „miruki☆ Life sounds better in pink.“ bleiben, obwohl die Videos sonst ohne Text sind?]
 
 ## Gemini
@@ -38,9 +63,10 @@ Die Brand-Bibel ist älter. Diese Punkte gehen vor:
 ## Plattform-Regeln
 Kurz zusammengefasst, keine Rechtsberatung. Regeln ändern sich.
 
-- **Instagram, KI-Bilder:** Was wie ein echtes Foto aussieht, muss als KI gekennzeichnet sein. Sonst wird es neuen Leuten nicht mehr empfohlen. Klar gezeichnete Bilder sind ausgenommen. Die Kennzeichnung selbst kostet laut Bericht keine Reichweite. [TechCrunch, 2.12.2026](https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/)
-- **TikTok, KI-Videos:** Realistisch wirkende KI-Inhalte müssen gekennzeichnet werden. Im Zweifel kennzeichnen wir. [TikTok](https://support.tiktok.com/en/using-tiktok/creating-videos/ai-generated-content)
+- **Instagram, KI-Bilder:** Was wie ein echtes Foto aussieht, muss als KI gekennzeichnet sein. Sonst wird es neuen Leuten nicht mehr empfohlen. Klar gezeichnete Bilder sind laut Bericht ausgenommen, also auch unser normaler Cartoon-Stil. Die Kennzeichnung selbst kostet laut Bericht keine Reichweite. [TechCrunch, 2.12.2026](https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/)
+- **TikTok, KI-Videos:** Realistisch wirkende KI-Inhalte müssen gekennzeichnet werden. Für Cartoons ist die Seite weniger eindeutig. Im Zweifel kennzeichnen wir. [TikTok](https://support.tiktok.com/en/using-tiktok/creating-videos/ai-generated-content)
 - **TikTok, Musik:** Für alles Geschäftliche nur Musik aus der Commercial Music Library, auch ohne bezahlte Werbung. Miruki soll eine Marke werden, deshalb halten wir uns von Anfang an daran. [TikTok](https://ads.tiktok.com/help/article/commercial-music-library?lang=de)
+- **Fremde Marken:** Taschen, Kleidung und Geräte immer selbst erfinden. Keine bunten Monogramm-Muster, die an Luxusmarken erinnern. Im neuesten Beitrag sehen die Taschen im Schaufenster so aus.
 
 ## Für später: Accessoires verkaufen
 Noch keine Aufgabe für die Agenten. Vor dem ersten Einkauf klären:

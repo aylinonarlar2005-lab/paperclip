@@ -16,10 +16,10 @@ Vor Aufgabe 1 ausfüllen: „Noch offen“ in `kontext_social_und_regeln.md`.
 - **Priorität:** high
 
 **Beschreibung:**
-Schreibe auf Englisch je einen festen Textbaustein für Mika, für Kiko, für die Welt (Tokio, Sommer 2005) und für den Glitzer-Look der Instagram-Bilder. Diese Bausteine kopieren wir später Wort für Wort in jeden Prompt. Schreibe dazu je einen Prompt für ein Referenzbild von Mika und Kiko.
+Schreibe auf Englisch je einen festen Textbaustein für Mika, für Kiko, für die Welt (Tokio, Sommer 2005) und für den Glitzer-Look der Instagram-Bilder. Diese Bausteine kopieren wir später Wort für Wort in jeden Prompt. Schreibe dazu je einen Prompt für ein Referenzbild von Mika und Kiko. Kiko sieht bisher nicht immer gleich aus: Schlag eine feste Version für Haare, Top, Hose und Tattoos vor.
 
 **Fertig, wenn:**
-- Alle Merkmale aus der Brand-Bibel kommen vor, nichts ist dazuerfunden.
+- Alle Merkmale aus der Brand-Bibel kommen vor, nichts ist dazuerfunden. Vorschläge sind als solche markiert.
 - Jeder Baustein hat höchstens 80 Wörter.
 - Ich habe die Bausteine in Gemini ausprobiert und freigegeben.
 
@@ -30,7 +30,7 @@ Schreibe auf Englisch je einen festen Textbaustein für Mika, für Kiko, für di
 - **Priorität:** high
 
 **Beschreibung:**
-Schlage zehn Ideen für kurze TikTok-Videos vor, jede in höchstens drei Sätzen: erster Moment, was passiert, Pointe. Ohne Sprache und ohne Text im Bild. Markiere, welche mit einem einzigen Clip machbar sind. Empfiehl drei für den Anfang.
+Schlage zehn Ideen für kurze TikTok-Videos vor, jede in höchstens drei Sätzen: erster Moment, was passiert, Pointe. Ohne Sprache und ohne Text im Bild. Markiere, welche mit einem einzigen Clip machbar sind. Schau dir dafür die Liste der bisherigen Beiträge im Social-Dokument an und wiederhole nichts. Empfiehl drei für den Anfang.
 
 **Fertig, wenn:**
 - Zehn klar verschiedene Ideen stehen in der Aufgabe.
