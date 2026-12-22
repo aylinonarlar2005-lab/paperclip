@@ -6,6 +6,7 @@
 
 ## Was gerade gilt
 Die Brand-Bibel ist älter. Diese Punkte gehen vor:
+- Es gibt keine Serie „Tokyo Diaries“. Jedes Video und jedes Bild steht für sich: keine Folgen, keine Nummern, keine Fortsetzungen, keine Endkarte. Figuren und Look bleiben gleich.
 - Es wird vorerst nichts verkauft. Cases dürfen als Accessoire zu sehen sein, aber ohne Werbung.
 - Videos haben keine Sprache und keinen Text im Bild.
 - Captions und Sprüche sind auf Englisch.
@@ -51,12 +52,10 @@ Stand 22.12.2026: 10 Beiträge, 5 Follower, 82 Likes, noch kein Profiltext. Neue
 Die Zahlen sind noch zu klein für sichere Schlüsse. Als Vermutung zum Testen: Vier Beiträge liegen über 200, darunter Laden, Foto und Klapphandy, also kleine Szenen mit einem Gegenstand.
 
 ## Noch offen
-- [FRAGE: Welche der Beiträge oben zählen als Folgen der Tokyo Diaries, und mit welcher Nummer?]
 - [FRAGE: Wie soll Kiko fest aussehen? Siehe „Figurenstil“.]
-- [FRAGE: Soll die Endkarte „miruki☆ Life sounds better in pink.“ bleiben, obwohl die Videos sonst ohne Text sind?]
 
 ## Gemini
-- Ein Videoclip dauert 3 bis 10 Sekunden, im Ultra-Abo bis 15. Längere Geschichten bestehen deshalb aus mehreren Clips. [Google](https://support.google.com/gemini/answer/16126339)
+- Ein Videoclip dauert 3 bis 10 Sekunden, im Ultra-Abo bis 15. Längere Videos bestehen deshalb aus mehreren Clips. [Google](https://support.google.com/gemini/answer/16126339)
 - Man kann bis zu 5 Bilder als Vorlage hochladen. Feste Referenzbilder von Mika und Kiko helfen, damit sie gleich aussehen.
 - Schrift in KI-Bildern hat oft Fehler. Jeden Spruch vor dem Posten Buchstabe für Buchstabe lesen, oder ihn erst danach in einer Bild-App einfügen.
 
